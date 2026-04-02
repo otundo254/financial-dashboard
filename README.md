@@ -117,9 +117,8 @@ ORDER BY month;
 
 ## 👤 Author
 
-Your Name
+Dennis Maina 
 
-* LinkedIn: (your link)
-* GitHub: (your link)
+
 
 ---
