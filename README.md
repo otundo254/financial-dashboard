@@ -1,4 +1,4 @@
-# 📊 Financial Performance Dashboard (Kenyan Market Context)
+# 📊 Retail Financial Performance Dashboard-Kenyan Market
 
 ## 📌 Project Overview
 
